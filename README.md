@@ -6,6 +6,8 @@ the resulting model performs equally well for different kinds of player.
 
 ## V5 evaluation notebooks
 
+[Download the V4-to-V5 improvements summary (PDF)](outputs/v5/v5-improvements-summary.pdf).
+
 The eleven notebooks under [notebooks](notebooks) contain saved outputs. The
 original random-split results remain available in the earlier notebooks and
 [outputs/tables](outputs/tables). The V5 outputs are grouped separately in
